@@ -3,6 +3,8 @@ import random
 import json
 import pickle
 import numpy as np
+import nltk
+nltk.download('wordnet', quiet=True)
 from nltk.stem import WordNetLemmatizer
 from nltk.tokenize import TreebankWordTokenizer
 from tensorflow.keras.models import load_model
